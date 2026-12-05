@@ -1,18 +1,20 @@
 To Do
 
-lecture: lec13
-lab: lab05
+lecture: lec17
+lab: lab06
 proj: project3
 
-🔧 阶段三：工具链与数字逻辑基础（Week 5 - Week 6）
+### 🧠 阶段四：处理器设计核心（数据通路与流水线）（Week 7 - Week 9 中）
 
-连接软件编译过程和底层数字电路。
+硬核 CPU 搭建，理解指令是如何在硬件上跑起来的。
 
 - Lecture:
-  - Lec 13 (9/25): Compilation, Assembly, Linking, Loading (工具链)
-  - Lec 14 (9/28): Intro to Synchronous Digital Systems (SDS)
-  - Lec 15 (9/30): State Machines
-  - Lec 16 (10/2): Combinational Logic
-- Lab: Lab 5 (Logisim)
+  - Lec 17 (10/5): Combinational Logic Blocks
+  - Lec 18 & 19 (10/7, 10/9): Single-Cycle CPU I & II (Datapath)
+  - Lec 20 (10/12): Single-Cycle CPU Control
+  - Lec 21 & 22 (10/14, 10/16): Pipelining I & II
+  - Lec 23 (10/19): Pipelining III
+- Lab: Lab 5 (继续 Logisim) -> Lab 6 (Pipelining and CPU)
 - Project/Homework:
-  - Homework 6 (Digital Logic)
+  - Homework 7 (Pipelining)
+  - Project 3: CS61CPU (11/16 截止，贯穿整个 10 月份)
